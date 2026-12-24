@@ -1,0 +1,18 @@
+{
+  "name": "Śabdaviveka",
+  "short_name": "Śabdaviveka",
+  "description": "A Sanskrit noun-versus-verb grammar game and drill app.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4ead8",
+  "theme_color": "#7a2e1f",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

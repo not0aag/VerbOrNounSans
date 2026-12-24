@@ -1,0 +1,13 @@
+:root {
+  --font-display: "Fraunces", "Noto Serif Devanagari", serif;
+  --font-body: "Source Sans 3", "Noto Sans Devanagari", sans-serif;
+  --font-deva: "Noto Serif Devanagari", "Noto Sans Devanagari", serif;
+  --radius: 22px;
+  --shadow: 0 18px 50px rgba(48, 24, 12, 0.14);
+  --noun: #0f6e6b;
+  --verb: #b45309;
+  --danger: #9f1239;
+  --ok: #166534;
+  --focus: #1d4ed8;
+  --space: clamp(1rem, 2vw, 1.6rem);
+}
